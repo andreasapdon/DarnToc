@@ -32,6 +32,7 @@ Bydded y grym gyda chi i gyd!
 - **Big clips welcome.** Clips open in the background, with download progress for clips in iCloud Drive. Export progress shows how much has been written and roughly how long is left.
 - **Safe exports.** Every file is written under a temporary name, then reopened and frame-counted before it's given its final name. A failed, cancelled or interrupted export never leaves a damaged file that looks like a finished clip. The Mac won't sleep during an export, and existing files are never overwritten by the queue.
 - **Metadata kept.** Camera, lens, scene and take, timecode, GPS location, per-frame data, audio and embedded LUTs all carry over. Settings saved in a `.sidecar` file (e.g. from Resolve) are written into the trimmed file.
+- **Wrong camera clock?** If a clip's file date is in the future, DarnToc offers to correct it, for the original, the exported trims, or both. Only the file date changes; the timecode and metadata inside the clip are left alone.
 - **Clip Info.** Press ⌘I to see camera and per-frame details for the clip and frame you're looking at.
 - **Built-in help.** Help → DarnToc Help (⌘?).
 
