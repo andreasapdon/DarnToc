@@ -22,9 +22,7 @@ Bydded y grym gyda chi i gyd!
 
 ---
 
-<p align="center">
-  <img src="DarnToc README loop.mp4" alt="DarnToc Video" width="800">
-</p>
+[![Watch the one-minute demo](https://img.youtube.com/vi/PCzmza19kH4/hqdefault.jpg)](https://youtu.be/PCzmza19kH4)
 
 ## Features
 
