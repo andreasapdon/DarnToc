@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="DarnTocSShot.png" alt="DarnToc screenshot" width="800">
+  <img src="DarnToc README loop.gif" alt="DarnToc GIF" width="800">
 </p>
 
 # DarnToc for Blackmagic RAW
@@ -21,6 +21,8 @@ Bydded y grym gyda chi i gyd!
 **[⬇ Download the latest version](../../releases/latest)**
 
 ---
+
+[![Watch the one-minute demo](https://img.youtube.com/vi/PCzmza19kH4/hqdefault.jpg)](https://youtu.be/PCzmza19kH4)
 
 ## Features
 
