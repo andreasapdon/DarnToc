@@ -2,13 +2,13 @@
   <img src="DarnToc README loop.gif" alt="DarnToc GIF" width="800">
 </p>
 
-# DarnToc for Blackmagic RAW
+# DarnToc
 
-**Trim Blackmagic RAW clips on your Mac, losslessly.**
+**Trim Blackmagic RAW and ProRes clips on your Mac, losslessly.**
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/andreasapdon)
 
-DarnToc opens a `.braw` clip, lets you find exactly the frames you want, and saves them as a new `.braw` file. Frames are copied exactly as the camera recorded them: no re-encoding, no quality loss. The new file opens in DaVinci Resolve like any other Blackmagic RAW clip, with all of its camera metadata intact.
+DarnToc opens a Blackmagic RAW (`.braw`) or ProRes (`.mov`) clip, lets you find exactly the frames you want, and saves them as a new file in the same format. Frames are copied exactly as the camera recorded them: no re-encoding, no quality loss. The new file opens in DaVinci Resolve like the original, with its metadata, timecode and sound intact.
 
 It's built for the everyday job of cutting a long recording down to the parts you actually need before you edit, archive or share it.
 
@@ -27,14 +27,15 @@ Bydded y grym gyda chi i gyd!
 ## Features
 
 - **Lossless trims.** Frames are copied byte-for-byte, so quality is identical to the original.
+- **Blackmagic RAW and ProRes.** ProRes from Blackmagic cameras, iPhone, recorders and other cameras: 422 Proxy to 4444 XQ. Trims stay ProRes, cut on the exact frame, with sound in sync and timecode carried over.
 - **Fast preview.** Smooth scrubbing and playback with sound, decoded on your Mac's GPU. A filmstrip and timeline help you find your place in long clips.
 - **Frame-accurate In and Out.** Press I and O, drag the handles, or type an exact frame number, timecode or offset (+5, −10).
-- **Rec.709 and LUT preview.** Shows log (Film) footage with normal contrast while you choose frames. Clips with a built-in LUT get a LUT switch instead, so you can see the log image underneath. Exported files keep the camera's original settings.
+- **Rec.709 and LUT preview.** For Blackmagic RAW, shows log (Film) footage with normal contrast while you choose frames. Clips with a built-in LUT get a LUT switch instead, so you can see the log image underneath. Exported files keep the camera's original settings. ProRes clips are shown as recorded.
 - **Export queue.** Mark several ranges, from one clip or many, across several cards or drives, then export them all to a folder in one go. There's no limit on how many. The queue is kept between launches. Changed your mind mid-batch? Skip the clip in progress and the rest carry on.
 - **Checks for space first.** Before an export starts, DarnToc checks the drive has room. If a batch won't fit, untick clips until it does; the unticked ones stay in the queue for another drive.
 - **Big clips welcome.** Clips open in the background, with download progress for clips in iCloud Drive. Export progress shows how much has been written and roughly how long is left.
 - **Safe exports.** Every file is written under a temporary name, then reopened and frame-counted before it's given its final name. A failed, cancelled or interrupted export never leaves a damaged file that looks like a finished clip. The Mac won't sleep during an export, and existing files are never overwritten by the queue.
-- **Metadata kept.** Camera, lens, scene and take, timecode, GPS location, per-frame data, audio and embedded LUTs all carry over. Settings saved in a `.sidecar` file (e.g. from Resolve) are written into the trimmed file.
+- **Metadata kept.** For Blackmagic RAW: camera, lens, scene and take, timecode, GPS location, per-frame data, audio and embedded LUTs all carry over, and settings saved in a `.sidecar` file (e.g. from Resolve) are written into the trimmed file. For ProRes: timecode, audio and the clip's metadata carry over.
 - **Wrong camera clock?** If a clip's file date is in the future, DarnToc offers to correct it, for the original, the exported trims, or both. Only the file date changes; the timecode and metadata inside the clip are left alone.
 - **Clip Info.** Press ⌘I to see camera and per-frame details for the clip and frame you're looking at.
 - **Built-in help.** Help → DarnToc Help (⌘?).
@@ -44,6 +45,7 @@ Bydded y grym gyda chi i gyd!
 - macOS 14 Sonoma or later
 - Apple silicon or Intel Mac (runs natively on both; no Rosetta)
 - Blackmagic RAW (`.braw`) clips. Tested with Blackmagic Pocket Cinema Camera 4K footage, 4K60 clips over 800 GB, and Blackmagic Design's URSA Cine 17K sample clips.
+- ProRes clips in a QuickTime `.mov`. Tested with iPhone 17 Pro ProRes. H.264 and HEVC files can't be cut losslessly at any frame, so DarnToc doesn't open them.
 
 ## Install
 
@@ -53,7 +55,7 @@ Bydded y grym gyda chi i gyd!
 
 DarnToc is signed with a Developer ID and notarised by Apple.
 
-To open clips straight from Finder, right-click a `.braw` file and choose **Open With → DarnToc**.
+To open clips straight from Finder, right-click a `.braw` or `.mov` file and choose **Open With → DarnToc**.
 
 ## Quick start
 
@@ -80,6 +82,8 @@ DarnToc uses the Blackmagic RAW SDK. The Blackmagic RAW SDK and its API librarie
 **DarnToc is an independent product. It is not made, endorsed or supported by Blackmagic Design.**
 
 The Blackmagic RAW SDK licence and third-party notices are included in the app: **Help → Acknowledgements**.
+
+ProRes is a trademark of Apple Inc. DarnToc is not made, endorsed or supported by Apple.
 
 ## Feedback
 
