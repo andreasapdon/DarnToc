@@ -29,6 +29,8 @@ Bydded y grym gyda chi i gyd!
 - **Lossless trims.** Frames are copied byte-for-byte, so quality is identical to the original.
 - **Blackmagic RAW and ProRes.** ProRes from Blackmagic cameras, iPhone, recorders and other cameras: 422 Proxy to 4444 XQ. Trims stay ProRes, cut on the exact frame, with sound in sync and timecode carried over.
 - **Fast preview.** Smooth scrubbing and playback with sound, decoded on your Mac's GPU. A filmstrip and timeline help you find your place in long clips.
+- **See the sound.** A waveform under the filmstrip shows the clip's audio from start to end, so you can spot a clap, a word or a bang and go straight to it.
+- **J/K/L shuttle, as in Resolve.** L plays forward, J backward; press again for 2×, 4×, 8×. K stops. Hold K with J or L to step a frame or play at half speed. Sound plays at every speed, at normal pitch, so you can find a cue by ear.
 - **Frame-accurate In and Out.** Press I and O, drag the handles, or type an exact frame number, timecode or offset (+5, −10).
 - **Rec.709 and LUT preview.** For Blackmagic RAW, shows log (Film) footage with normal contrast while you choose frames. Clips with a built-in LUT get a LUT switch instead, so you can see the log image underneath. Exported files keep the camera's original settings. ProRes clips are shown as recorded.
 - **Export queue.** Mark several ranges, from one clip or many, across several cards or drives, then export them all to a folder in one go. There's no limit on how many. The queue is kept between launches. Changed your mind mid-batch? Skip the clip in progress and the rest carry on.
@@ -63,7 +65,7 @@ To open clips straight from Finder, right-click a `.braw` or `.mov` file and cho
 2. Scrub to the first frame you want and press **I**; scrub to the last and press **O**.
 3. Press ⌘E to export, or **A** to add the range to the queue and export several at once.
 
-Space plays, ←/→ step one frame, ⇧←/⇧→ step ten, and ⌘G jumps to a frame or timecode. The full shortcut list is in the built-in help.
+Space plays, J/K/L shuttle, ←/→ step one frame, ⇧←/⇧→ step ten, and ⌘G jumps to a frame or timecode. The full shortcut list is in the built-in help.
 
 ## Privacy
 
