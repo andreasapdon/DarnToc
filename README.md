@@ -27,7 +27,7 @@ Bydded y grym gyda chi i gyd!
 ## Features
 
 - **Lossless trims.** Frames are copied byte-for-byte, so quality is identical to the original.
-- **Blackmagic RAW and ProRes.** ProRes from Blackmagic cameras, iPhone, recorders and other cameras: 422 Proxy to 4444 XQ. Trims stay ProRes, cut on the exact frame, with sound in sync and timecode carried over.
+- **Blackmagic RAW and ProRes.** ProRes from Blackmagic cameras, iPhone, recorders and other cameras: 422 Proxy to 4444 XQ. Trims stay ProRes, cut on the exact frame, with sound in sync and a timecode track that starts at the In point, so they line up with the original by timecode in Resolve. iPhone footage with uneven frame timing is handled frame-exactly too.
 - **Fast preview.** Smooth scrubbing and playback with sound, decoded on your Mac's GPU. A filmstrip and timeline help you find your place in long clips.
 - **See the sound.** A waveform under the filmstrip shows the clip's audio from start to end, so you can spot a clap, a word or a bang and go straight to it.
 - **J/K/L shuttle, as in Resolve.** L plays forward, J backward; press again for 2×, 4×, 8×. K stops. Hold K with J or L to step a frame or play at half speed. Sound plays at every speed, at normal pitch, so you can find a cue by ear.
@@ -37,7 +37,7 @@ Bydded y grym gyda chi i gyd!
 - **Checks for space first.** Before an export starts, DarnToc checks the drive has room. If a batch won't fit, untick clips until it does; the unticked ones stay in the queue for another drive.
 - **Big clips welcome.** Clips open in the background, with download progress for clips in iCloud Drive. Export progress shows how much has been written and roughly how long is left.
 - **Safe exports.** Every file is written under a temporary name, then reopened and frame-counted before it's given its final name. A failed, cancelled or interrupted export never leaves a damaged file that looks like a finished clip. The Mac won't sleep during an export, and existing files are never overwritten by the queue.
-- **Metadata kept.** For Blackmagic RAW: camera, lens, scene and take, timecode, GPS location, per-frame data, audio and embedded LUTs all carry over, and settings saved in a `.sidecar` file (e.g. from Resolve) are written into the trimmed file. For ProRes: timecode, audio and the clip's metadata carry over.
+- **Metadata kept.** For Blackmagic RAW: camera, lens, scene and take, timecode, GPS location, per-frame data, audio and embedded LUTs all carry over, and settings saved in a `.sidecar` file (e.g. from Resolve) are written into the trimmed file. For ProRes: audio and the clip's metadata carry over, and timecode is set to the In point.
 - **Wrong camera clock?** If a clip's file date is in the future, DarnToc offers to correct it, for the original, the exported trims, or both. Only the file date changes; the timecode and metadata inside the clip are left alone.
 - **Clip Info.** Press ⌘I to see camera and per-frame details for the clip and frame you're looking at.
 - **Built-in help.** Help → DarnToc Help (⌘?).
