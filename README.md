@@ -32,16 +32,17 @@ Bydded y grym gyda chi i gyd!
 - **See the sound.** A waveform under the filmstrip shows the clip's audio from start to end, so you can spot a clap, a word or a bang and go straight to it.
 - **J/K/L shuttle, as in Resolve.** L plays forward, J backward; press again for 2×, 4×, 8×. K stops. Hold K with J or L to step a frame or play at half speed. Sound plays at every speed, at normal pitch, so you can find a cue by ear.
 - **Frame-accurate In and Out.** Press I and O, drag the handles, or type an exact frame number, timecode or offset (+5, −10).
-- **Rec.709 and LUT preview.** For Blackmagic RAW, shows log (Film) footage with normal contrast while you choose frames. Clips with a built-in LUT get a LUT switch instead, so you can see the log image underneath. Exported files keep the camera's original settings. ProRes clips have no Rec.709 or LUT switch.
-- **Preview exposure.** Footage too dark or too bright to judge? The sun button brightens or darkens the preview by up to 5 stops, for Blackmagic RAW and ProRes. Only the preview changes; exported files stay exactly as recorded.
+- **Preview through a LUT.** Log footage looks flat, so DarnToc can show it with normal contrast while you choose frames. For Blackmagic RAW it uses the LUT built into the clip, or Rec.709 if there isn't one. You can add your own `.cube` LUTs for Blackmagic RAW and ProRes, and DarnToc remembers your choice for each kind of footage. Press D to turn the LUT off and on, or C to flip between the last two. Exported files keep the camera's original settings.
+- **Picture only, full screen.** Press F to fill the screen with the picture, with just the filmstrip and waveform below. Play, shuttle, mark In and Out and add to the queue from the keyboard.
+- **Preview exposure.** Footage too dark or too bright to judge? The sun button, or the U and N keys, brightens or darkens the preview by up to 5 stops, for Blackmagic RAW and ProRes. Only the preview changes; exported files stay exactly as recorded.
 - **Export queue.** Mark several ranges, from one clip or many, across several cards or drives, then export them all to a folder in one go. There's no limit on how many. The queue is kept between launches. Changed your mind mid-batch? Skip the clip in progress and the rest carry on. Left-handed? View → Export Queue on Left puts the queue on the other side.
 - **Checks for space first.** Before an export starts, DarnToc checks the drive has room. If a batch won't fit, untick clips until it does; the unticked ones stay in the queue for another drive.
 - **Big clips welcome.** Clips open in the background, with download progress for clips in iCloud Drive. Export progress shows how much has been written and roughly how long is left.
 - **Safe exports.** Every file is written under a temporary name, then reopened and frame-counted before it's given its final name. A failed, cancelled or interrupted export never leaves a damaged file that looks like a finished clip. The Mac won't sleep during an export, and existing files are never overwritten by the queue.
 - **Metadata kept.** For Blackmagic RAW: camera, lens, scene and take, timecode, GPS location, per-frame data, audio and embedded LUTs all carry over, and settings saved in a `.sidecar` file (e.g. from Resolve) are written into the trimmed file. For ProRes: audio and the clip's metadata carry over, and timecode is set to the In point.
 - **Wrong camera clock?** If a clip's file date is in the future, DarnToc offers to correct it, for the original, the exported trims, or both. Only the file date changes; the timecode and metadata inside the clip are left alone.
-- **Clip Info.** Press ⌘I to see camera and per-frame details for the clip and frame you're looking at.
-- **Built-in help.** Help → DarnToc Help (⌘?).
+- **Clip Info.** Press ⌘I to see camera and per-frame details for the clip and frame you're looking at. In the picture-only view, hold ⌘I to see them over the picture.
+- **Built-in help.** Press H to open it, and H or Esc to close it.
 
 ## Requirements
 
@@ -66,7 +67,7 @@ To open clips straight from Finder, right-click a `.braw` or `.mov` file and cho
 2. Scrub to the first frame you want and press **I**; scrub to the last and press **O**.
 3. Press ⌘E to export, or **A** to add the range to the queue and export several at once.
 
-Space plays, J/K/L shuttle, ←/→ step one frame, ⇧←/⇧→ step ten, and ⌘G jumps to a frame or timecode. The full shortcut list is in the built-in help.
+Space plays, J/K/L shuttle, ←/→ step one frame, ⇧←/⇧→ step ten, and ⌘G jumps to a frame or timecode. F shows just the picture, full screen. The full shortcut list is in the built-in help.
 
 ## Privacy
 
