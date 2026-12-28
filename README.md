@@ -63,6 +63,21 @@ DarnToc is signed with a Developer ID and notarised by Apple.
 
 To open clips straight from Finder, right-click a `.braw` or `.mov` file and choose **Open With → DarnToc**.
 
+## Windows
+
+**You need** Windows 10 or 11, on an Intel or AMD PC (x64) or Windows on ARM.
+
+1. Download the zip for your PC from the [Windows release](https://github.com/andreasapdon/WinDarnToc/releases/latest): **windows-x64** for most PCs, or **windows-arm64** for Windows on ARM, such as Snapdragon laptops.
+2. Unzip it anywhere, and keep all the files together.
+3. Double-click **DarnToc.exe**. There's nothing to install.
+
+The Windows version isn't code-signed yet, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**. You only need to do this once.
+
+**What's different on Windows**
+
+- The diagnostic log and export queue are kept in `%LOCALAPPDATA%\DarnToc`.
+- **Help → Send Error Report…** puts the report on your Desktop and opens an email for you to attach it to.
+
 ## Linux
 
 **You need** a 64-bit Intel or AMD PC (x86_64) with Linux from 2022 or later, such as Ubuntu 22.04, Linux Mint 21, Debian 12 or Fedora 36. There's no ARM version.
@@ -87,9 +102,9 @@ Space plays, J/K/L shuttle, ←/→ step one frame, ⇧←/⇧→ step ten, and 
 
 ## Privacy
 
-DarnToc works entirely on your Mac. It collects no data, has no analytics and makes no network connections of its own. The exceptions: clicking a GPS location in Clip Info opens Apple Maps, and opening a clip stored in iCloud Drive asks macOS to download it.
+DarnToc works entirely on your computer. It collects no data, has no analytics and makes no network connections of its own. The exceptions, on a Mac: clicking a GPS location in Clip Info opens Apple Maps, and opening a clip stored in iCloud Drive asks macOS to download it.
 
-DarnToc keeps a diagnostic log on your Mac in `~/Library/Logs/DarnToc`. It contains clip file names, folder paths and technical details such as your Mac's model and macOS version, never video. It's only sent if you choose **Help → Send Error Report…** and send the email yourself. The export queue is stored locally in `~/Library/Application Support/DarnToc`.
+DarnToc keeps a diagnostic log on your computer. It contains clip file names, folder paths and technical details such as your computer's model and system version, never video. It's only sent if you choose **Help → Send Error Report…** and send the email yourself. The export queue is stored on your computer too. On a Mac, the log is in `~/Library/Logs/DarnToc` and the queue in `~/Library/Application Support/DarnToc`; the Windows and Linux sections above say where they are on those systems.
 
 ## Disclaimer
 
@@ -109,7 +124,7 @@ ProRes is a trademark of Apple Inc. DarnToc is not made, endorsed or supported b
 
 ## Feedback
 
-Something not working? Choose **Help → Send Error Report…**: DarnToc creates an email with its diagnostic log attached, and you can read it before sending.
+Something not working? Choose **Help → Send Error Report…**: DarnToc creates an email with its diagnostic log attached (on Windows and Linux, you attach the report yourself), and you can read it before sending.
 
 Have a suggestion? Open an [issue](../../issues).
 
