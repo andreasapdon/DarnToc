@@ -4,7 +4,7 @@
 
 # DarnToc
 
-**Trim Blackmagic RAW and ProRes clips on your Mac, losslessly.**
+**Trim Blackmagic RAW and ProRes clips on Mac, Windows and Linux, losslessly.**
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/andreasapdon)
 
@@ -18,7 +18,9 @@ Why Cymraeg? - because the Welsh language is beautiful, and "Darn" is "a little 
 
 Bydded y grym gyda chi i gyd!
 
-**[⬇ Download the latest version](../../releases/latest)**
+**⬇ Download:** [Mac](https://github.com/andreasapdon/DarnToc/releases/latest) · [Windows](https://github.com/andreasapdon/WinDarnToc/releases/latest) · [Linux](https://github.com/andreasapdon/DarnToc/releases/tag/v.1.8.1-linux)
+
+The rest of this page describes the Mac version. Windows and Linux work much the same way: use Ctrl where it says ⌘.
 
 ---
 
@@ -61,6 +63,20 @@ DarnToc is signed with a Developer ID and notarised by Apple.
 
 To open clips straight from Finder, right-click a `.braw` or `.mov` file and choose **Open With → DarnToc**.
 
+## Linux
+
+**You need** a 64-bit Intel or AMD PC (x86_64) with Linux from 2022 or later, such as Ubuntu 22.04, Linux Mint 21, Debian 12 or Fedora 36. There's no ARM version.
+
+1. Download the `.AppImage` file from the [Linux release](https://github.com/andreasapdon/DarnToc/releases/tag/v.1.8.1-linux).
+2. Right-click it, choose **Properties → Permissions**, and allow it to run as a program.
+3. Double-click it. There's nothing to install.
+
+**What's different on Linux**
+
+- The preview is decoded on the processor, not the graphics card. If playback isn't smooth, try 1/4 or 1/8 in the Preview menu. Exports aren't affected.
+- The diagnostic log and export queue are kept in `~/.local/share/DarnToc`.
+- **Help → Send Error Report…** puts the report on your Desktop and opens an email for you to attach it to.
+
 ## Quick start
 
 1. Press ⌘O or drag a clip onto the window.
@@ -86,6 +102,8 @@ DarnToc uses the Blackmagic RAW SDK. The Blackmagic RAW SDK and its API librarie
 **DarnToc is an independent product. It is not made, endorsed or supported by Blackmagic Design.**
 
 The Blackmagic RAW SDK licence and third-party notices are included in the app: **Help → Acknowledgements**.
+
+On Windows and Linux, ProRes support uses [FFmpeg](https://ffmpeg.org), licensed under the LGPL 2.1 or later.
 
 ProRes is a trademark of Apple Inc. DarnToc is not made, endorsed or supported by Apple.
 
