@@ -139,4 +139,4 @@ Have a suggestion? Open an [issue](../../issues).
 ## Support
 If DarnToc saves you time, you can [buy me a coffee](https://buymeacoffee.com/andreasapdon) ☕
 
-© 2026 Andrew Rees
+© 2026–2027 Andrew Rees
