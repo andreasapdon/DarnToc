@@ -18,7 +18,14 @@ Why Cymraeg? - because the Welsh language is beautiful, and "Darn" is "a little 
 
 Bydded y grym gyda chi i gyd!
 
-**⬇ Download:** [Mac](https://github.com/andreasapdon/DarnToc/releases/latest) · [Windows](https://github.com/andreasapdon/WinDarnToc/releases/latest) · [Linux](https://github.com/andreasapdon/DarnToc/releases/tag/v2.1-linux)
+**⬇ [Download DarnToc for Mac, Windows or Linux](https://github.com/andreasapdon/DarnToc/releases/latest)**
+
+| Your computer | File to choose, under Assets |
+|---|---|
+| Mac (Apple silicon or Intel) | the `.dmg` |
+| Windows, most PCs (Intel or AMD) | `windows-x64.zip` |
+| Windows on ARM, such as Snapdragon laptops | `windows-arm64.zip` |
+| Linux (64-bit Intel or AMD) | the `.AppImage` |
 
 The rest of this page describes the Mac version. Windows and Linux work much the same way: use Ctrl where it says ⌘.
 
@@ -67,7 +74,7 @@ To open clips straight from Finder, right-click a `.braw` or `.mov` file and cho
 
 **You need** Windows 10 or 11, on an Intel or AMD PC (x64) or Windows on ARM.
 
-1. Download the zip for your PC from the [Windows release](https://github.com/andreasapdon/WinDarnToc/releases/latest): **windows-x64** for most PCs, or **windows-arm64** for Windows on ARM, such as Snapdragon laptops.
+1. Download the zip for your PC from the [Releases page](../../releases/latest): **windows-x64** for most PCs, or **windows-arm64** for Windows on ARM, such as Snapdragon laptops.
 2. Unzip it anywhere, and keep all the files together.
 3. Double-click **DarnToc.exe**. There's nothing to install.
 
@@ -82,7 +89,7 @@ The Windows version isn't code-signed yet, so Windows may show "Windows protecte
 
 **You need** a 64-bit Intel or AMD PC (x86_64) with Linux from 2022 or later, such as Ubuntu 22.04, Linux Mint 21, Debian 12 or Fedora 36. There's no ARM version.
 
-1. Download the `.AppImage` file from the [Linux release](https://github.com/andreasapdon/DarnToc/releases/tag/v2.1-linux).
+1. Download the `.AppImage` file from the [Releases page](../../releases/latest).
 2. Right-click it, choose **Properties → Permissions**, and allow it to run as a program.
 3. Double-click it. There's nothing to install.
 
