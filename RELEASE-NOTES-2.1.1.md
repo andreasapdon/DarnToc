@@ -1,6 +1,6 @@
 DarnToc 2.1.1
 
-The export queue now fits beside the picture in small windows and on small screens, on Mac, Windows and Linux. Trims and exports are unchanged.
+DarnToc now fits small screens and scaled displays with the export queue open. Trims and exports are unchanged.
 
 ### Which file do I need?
 
@@ -14,10 +14,12 @@ The export queue now fits beside the picture in small windows and on small scree
 They're under **Assets**, at the bottom of this page.
 
 ### Fixed
-• **Opening the export queue no longer pushes the picture off the left of the window.** In a small window, the left end of the picture, filmstrip and waveform could be cut off.
-• **Buttons keep their full names in a small window.** With the queue open, Set In, Set Out and Export Trim could shrink to "…". Now the buttons move onto a second line when there isn't room for them all, and so do the Frame, In, Out and Duration readouts.
+• **Opening the export queue in a small window no longer cuts off the picture or runs off the screen.** When the buttons and readouts don't fit on one line, they now break onto more. Wide windows look the same as before.
+• **The blue In and Out handles are steadier on Windows and Linux**, as they already were on the Mac. They move only as far as the mouse does, wherever you take hold of them, and a click that slips a little changes nothing.
 
-Larger windows look the same as before.
+### Good to know
+• The keyboard shortcuts haven't changed, and your marks, stars, queue and settings carry over.
+• On a 1280×720 screen scaled to 150%, the window can still be slightly too tall on Linux when the queue is open and the clip has sound. Closing the queue makes it fit.
 
 ### Install
 
