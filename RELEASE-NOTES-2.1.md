@@ -21,7 +21,7 @@ All the keyboard shortcuts work as before.
 
 ### Fixed
 • **In and Out handles no longer get stuck together.** When both were on the same frame, or nearly, one could get in the way of the other. Now drag left to move In, or right to move Out. This works in the normal window too.
-• **Windows and Linux:** clicking a blue handle without dragging it no longer moves the In or Out point.
+• **Clicking a blue handle without dragging it** no longer moves the In or Out point.
 
 ### Install
 
