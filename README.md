@@ -18,7 +18,7 @@ Why Cymraeg? - because the Welsh language is beautiful, and "Darn" is "a little 
 
 Bydded y grym gyda chi i gyd!
 
-**⬇ Download:** [Mac](https://github.com/andreasapdon/DarnToc/releases/latest) · [Windows](https://github.com/andreasapdon/WinDarnToc/releases/latest) · [Linux](https://github.com/andreasapdon/DarnToc/releases/tag/v2.0.1-linux)
+**⬇ Download:** [Mac](https://github.com/andreasapdon/DarnToc/releases/latest) · [Windows](https://github.com/andreasapdon/WinDarnToc/releases/latest) · [Linux](https://github.com/andreasapdon/DarnToc/releases/tag/v2.1-linux)
 
 The rest of this page describes the Mac version. Windows and Linux work much the same way: use Ctrl where it says ⌘.
 
@@ -82,7 +82,7 @@ The Windows version isn't code-signed yet, so Windows may show "Windows protecte
 
 **You need** a 64-bit Intel or AMD PC (x86_64) with Linux from 2022 or later, such as Ubuntu 22.04, Linux Mint 21, Debian 12 or Fedora 36. There's no ARM version.
 
-1. Download the `.AppImage` file from the [Linux release](https://github.com/andreasapdon/DarnToc/releases/tag/v2.0.1-linux).
+1. Download the `.AppImage` file from the [Linux release](https://github.com/andreasapdon/DarnToc/releases/tag/v2.1-linux).
 2. Right-click it, choose **Properties → Permissions**, and allow it to run as a program.
 3. Double-click it. There's nothing to install.
 
