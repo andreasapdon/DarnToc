@@ -4,11 +4,11 @@
 
 # DarnToc
 
-**Trim Blackmagic RAW and ProRes clips on Mac, Windows and Linux, losslessly.**
+**Trim Blackmagic RAW, ProRes and CinemaDNG clips on Mac, Windows and Linux, losslessly.**
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/andreasapdon)
 
-DarnToc opens a Blackmagic RAW (`.braw`) or ProRes (`.mov`) clip, lets you find exactly the frames you want, and saves them as a new file in the same format. Frames are copied exactly as the camera recorded them: no re-encoding, no quality loss. The new file opens in DaVinci Resolve like the original, with its metadata, timecode and sound intact.
+DarnToc opens a Blackmagic RAW (`.braw`), ProRes (`.mov`) or CinemaDNG (a folder of `.dng` frames) clip, lets you find exactly the frames you want, and saves them as a new clip in the same format. Frames are copied exactly as the camera recorded them: no re-encoding, no quality loss. The new clip opens in DaVinci Resolve like the original, with its metadata, timecode and sound intact.
 
 It's built for the everyday job of cutting a long recording down to the parts you actually need before you edit, archive or share it.
 
@@ -37,18 +37,19 @@ The rest of this page describes the Mac version. Windows and Linux work much the
 
 - **Lossless trims.** Frames are copied byte-for-byte, so quality is identical to the original.
 - **Blackmagic RAW and ProRes.** ProRes from Blackmagic cameras, iPhone, recorders and other cameras: 422 Proxy to 4444 XQ. Trims stay ProRes, cut on the exact frame, with sound in sync and a timecode track that starts at the In point, so they line up with the original by timecode in Resolve. iPhone footage with uneven frame timing is handled frame-exactly too.
+- **CinemaDNG.** A clip is a folder with one `.dng` file per frame, usually with a WAV. A trim is a new folder with exact copies of the frames, under their own names, and the WAV cut to match, so it still lines up by timecode. An existing folder is never replaced.
 - **Fast preview.** Smooth scrubbing and playback with sound, decoded on your Mac's GPU. A filmstrip and timeline help you find your place in long clips.
 - **See the sound.** A waveform under the filmstrip shows the clip's audio from start to end, so you can spot a clap, a word or a bang and go straight to it.
 - **J/K/L shuttle, as in Resolve.** L plays forward, J backward; press again for 2×, 4×, 8×. K stops. Hold K with J or L to step a frame or play at half speed. Sound plays at every speed, at normal pitch, so you can find a cue by ear.
 - **Frame-accurate In and Out.** Press I and O, drag the handles, or type an exact frame number, timecode or offset (+5, −10).
-- **Preview through a LUT.** Log footage looks flat, so DarnToc can show it with normal contrast while you choose frames. For Blackmagic RAW it uses the LUT built into the clip, or Rec.709 if there isn't one. You can add your own `.cube` LUTs for Blackmagic RAW and ProRes (but [not ProRes RAW](#why-cant-i-use-a-lut-on-prores-raw)), and DarnToc remembers your choice for each kind of footage. Press D to turn the LUT off and on, or C to flip between the last two. Exported files keep the camera's original settings.
+- **Preview through a LUT.** Log footage looks flat, so DarnToc can show it with normal contrast while you choose frames. For Blackmagic RAW it uses the LUT built into the clip, or Rec.709 if there isn't one. You can add your own `.cube` LUTs for Blackmagic RAW and ProRes (but [not ProRes RAW](#why-cant-i-use-a-lut-on-prores-raw) or CinemaDNG), and DarnToc remembers your choice for each kind of footage. Press D to turn the LUT off and on, or C to flip between the last two. Exported files keep the camera's original settings.
 - **Picture only, full screen.** Press F to fill the screen with the picture, with just the filmstrip, waveform and In/Out handles below. Drag to scrub and to set In and Out, or right-click to mark the frame you're on. The usual keys work too, including play, shuttle and add to queue.
-- **Preview exposure.** Footage too dark or too bright to judge? The sun button, or the U and N keys, brightens or darkens the preview by up to 5 stops, for Blackmagic RAW and ProRes. Only the preview changes; exported files stay exactly as recorded.
+- **Preview exposure.** Footage too dark or too bright to judge? The sun button, or the U and N keys, brightens or darkens the preview by up to 5 stops, for Blackmagic RAW, ProRes and CinemaDNG. Only the preview changes; exported files stay exactly as recorded.
 - **Export queue.** Mark several ranges, from one clip or many, across several cards or drives, then export them all to a folder in one go. There's no limit on how many. The queue is kept between launches. Changed your mind mid-batch? Skip the clip in progress and the rest carry on. Left-handed? View → Export Queue on Left puts the queue on the other side.
 - **Checks for space first.** Before an export starts, DarnToc checks the drive has room. If a batch won't fit, untick clips until it does; the unticked ones stay in the queue for another drive.
 - **Big clips welcome.** Clips open in the background, with download progress for clips in iCloud Drive. Export progress shows how much has been written and roughly how long is left.
 - **Safe exports.** Every file is written under a temporary name, then reopened and frame-counted before it's given its final name. A failed, cancelled or interrupted export never leaves a damaged file that looks like a finished clip. The Mac won't sleep during an export, and existing files are never overwritten by the queue.
-- **Metadata kept.** For Blackmagic RAW: camera, lens, scene and take, timecode, GPS location, per-frame data, audio and embedded LUTs all carry over, and settings saved in a `.sidecar` file (e.g. from Resolve) are written into the trimmed file. For ProRes: audio and the clip's metadata carry over, and timecode is set to the In point.
+- **Metadata kept.** For Blackmagic RAW: camera, lens, scene and take, timecode, GPS location, per-frame data, audio and embedded LUTs all carry over, and settings saved in a `.sidecar` file (e.g. from Resolve) are written into the trimmed file. For ProRes: audio and the clip's metadata carry over, and timecode is set to the In point. For CinemaDNG: each frame keeps its own metadata and timecode, and the WAV's start time moves to the In point.
 - **Wrong camera clock?** If a clip's file date is in the future, DarnToc offers to correct it, for the original, the exported trims, or both. Only the file date changes; the timecode and metadata inside the clip are left alone.
 - **Clip Info.** Press ⌘I to see camera and per-frame details for the clip and frame you're looking at. In the picture-only view, hold ⌘I to see them over the picture.
 - **Built-in help.** Press H to open it, and H or Esc to close it.
@@ -59,6 +60,7 @@ The rest of this page describes the Mac version. Windows and Linux work much the
 - Apple silicon or Intel Mac (runs natively on both; no Rosetta)
 - Blackmagic RAW (`.braw`) clips. Tested with Blackmagic Pocket Cinema Camera 4K footage, 4K60 clips over 800 GB, and Blackmagic Design's URSA Cine 17K sample clips.
 - ProRes clips in a QuickTime `.mov`. Tested with iPhone 17 Pro ProRes. H.264 and HEVC files can't be cut losslessly at any frame, so DarnToc doesn't open them.
+- CinemaDNG clips, each in a folder of its own. Tested with Sigma fp clips, in 1080p and 4K. Other cameras haven't been tried; if yours doesn't open or looks wrong, please [send an error report](#feedback).
 
 ## Install
 
@@ -68,7 +70,7 @@ The rest of this page describes the Mac version. Windows and Linux work much the
 
 DarnToc is signed with a Developer ID and notarised by Apple.
 
-To open clips straight from Finder, right-click a `.braw` or `.mov` file and choose **Open With → DarnToc**.
+To open clips straight from Finder, right-click a `.braw` or `.mov` file and choose **Open With → DarnToc**. For CinemaDNG, drag the clip's folder onto the DarnToc window.
 
 ## Windows
 
@@ -95,13 +97,13 @@ The Windows version isn't code-signed yet, so Windows may show "Windows protecte
 
 **What's different on Linux**
 
-- The preview is decoded on the processor, not the graphics card. If playback isn't smooth, try 1/4 or 1/8 in the Preview menu. Exports aren't affected.
+- The preview is decoded on the processor, not the graphics card. If playback isn't smooth, try 1/4 or 1/8 in the Preview menu. Exports aren't affected. 4K CinemaDNG is the most demanding.
 - The diagnostic log and export queue are kept in `~/.local/share/DarnToc`.
 - **Help → Send Error Report…** puts the report on your Desktop and opens an email for you to attach it to.
 
 ## Quick start
 
-1. Press ⌘O or drag a clip onto the window.
+1. Press ⌘O or drag a clip onto the window. For CinemaDNG, drag in the clip's folder, or press ⌘O and choose any frame in it.
 2. Scrub to the first frame you want and press **I**; scrub to the last and press **O**.
 3. Press ⌘E to export, or **A** to add the range to the queue and export several at once.
 
@@ -114,6 +116,8 @@ Camera LUTs are made for one particular log format, such as Apple Log, S-Log3 or
 ProRes RAW doesn't. It holds the sensor's data, which is decoded to linear light, not log. Put a log LUT straight on that and the contrast and colours come out wrong. To do it properly, DarnToc would first have to convert the raw picture to the log format the LUT expects, and that conversion is different for each make of camera, and sometimes each model. It would need one for every camera that records ProRes RAW, so DarnToc leaves LUTs out rather than show you misleading colours.
 
 You can still view and trim ProRes RAW clips losslessly, and adjust the preview's exposure, temperature and tint.
+
+CinemaDNG is raw sensor data too, so the same applies. DarnToc develops it to a normal picture for viewing, which may look a little different in Resolve.
 
 ## Privacy
 
