@@ -1,3 +1,5 @@
+DarnToc 2.2
+
 DarnToc now opens and trims CinemaDNG, alongside Blackmagic RAW and ProRes, on Mac, Windows and Linux.
 
 ### Which file do I need?
@@ -40,3 +42,4 @@ All new text is translated into Welsh, Japanese and Spanish.
 
 ---
 DarnToc is not affiliated with or endorsed by Blackmagic Design or Apple. Blackmagic RAW is a trademark of Blackmagic Design Pty. Ltd. ProRes is a trademark of Apple Inc.
+
