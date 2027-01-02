@@ -60,7 +60,7 @@ The rest of this page describes the Mac version. Windows and Linux work much the
 - Apple silicon or Intel Mac (runs natively on both; no Rosetta)
 - Blackmagic RAW (`.braw`) clips. Tested with Blackmagic Pocket Cinema Camera 4K footage, 4K60 clips over 800 GB, and Blackmagic Design's URSA Cine 17K sample clips.
 - ProRes clips in a QuickTime `.mov`. Tested with iPhone 17 Pro ProRes. H.264 and HEVC files can't be cut losslessly at any frame, so DarnToc doesn't open them.
-- CinemaDNG clips, each in a folder of its own. Tested with Sigma fp clips, in 1080p and 4K. Short Blackmagic Pocket Cinema Camera 4K clips, which had no sound, open and show correctly too. Other cameras, including the original Pocket Cinema Camera, haven't been tried; if yours doesn't open or looks wrong, please [send an error report](#feedback).
+- CinemaDNG clips, each in a folder of its own. Tested with Sigma fp clips, in 1080p and 4K. Short Blackmagic Pocket Cinema Camera 4K clips, which had no sound, work too, and a trim of one opens in DaVinci Resolve. Other cameras, including the original Pocket Cinema Camera, haven't been tried; if yours doesn't open or looks wrong, please [send an error report](#feedback).
 
 ## Install
 
