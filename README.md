@@ -97,7 +97,8 @@ The Windows version isn't code-signed yet, so Windows may show "Windows protecte
 
 **What's different on Linux**
 
-- The preview is decoded on the processor, not the graphics card. If playback isn't smooth, try 1/4 or 1/8 in the Preview menu. Exports aren't affected. 4K CinemaDNG is the most demanding.
+- The preview is decoded on the processor, not the graphics card. If playback isn't smooth, try 1/4 or 1/8 in the Preview menu. Exports aren't affected.
+- CinemaDNG takes the most work to show. An older laptop plays 1080p smoothly, but 4K skips frames to keep to time. The preview size makes little difference here; 1/4 is the quickest.
 - The diagnostic log and export queue are kept in `~/.local/share/DarnToc`.
 - **Help → Send Error Report…** puts the report on your Desktop and opens an email for you to attach it to.
 
